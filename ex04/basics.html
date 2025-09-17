@@ -1,0 +1,58 @@
+<!-- Create a web page that contain the following elements:
+• A pink background (“Pink ? what’s wrong with pink ?”). Be cautious, this is not
+a random color choice.
+• “Basics” as the navigation tab’s title.
+• A title -so bigger- in white, centered, that contains at least 1 special character.
+• Two images side by side representing online shops.
+• Under each image, a link to the matching website.
+• Under that, a horizontal line that separates the page (no matter the size of the
+window).
+• Finally, under this line, aligned on the right side of the page, in italic and with a
+monospace font, the copyright symbol, your login, and the current year. (“© wil
+2021”). 
+Note: this exercise should be consumed with moderation. -->
+
+<html>
+    <title> Ex04</title>
+<style>
+    body{
+        background-color: pink;
+    }
+    .a {
+        text-align: center;
+        color: white;
+    }
+    .brands{
+        display: flex;
+        /* text-align: center; */
+    }
+    .line{
+        align-self: center;
+    }
+    .credential{
+        text-align: right;
+        font-style: italic;
+        font-family: "monospace";
+    }
+</style>
+<body>
+    <h1 class="a">See u @ 16:20!</h1>
+    <div class="brands">
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/H%26M-Logo.svg"
+            alt="h&m">
+            <p>
+                <a href="https://www2.hm.com/de_de/index.html?srsltid=AfmBOor8JEuntyK6oRSFppP6eH_qSQ9AApajyyDSbtM2TFGc6DnJ7Ljr">Go to the Shop</a>
+            </p>
+        </div>
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/Zara_Logo.svg" alt="zara">
+            <p>
+                <a href="https://www.zara.com/de">Go to shop</a>
+            </p>
+        </div>
+    </div>
+    <hr>
+    <div class="credential">©fileonar 2025</div>
+</body>
+</html>
